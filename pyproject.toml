@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-code-evaluator"
+version = "0.2.0"
+description = "A lightweight framework for evaluating trusted Python implementations against test cases."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+include = ["evaluator*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
